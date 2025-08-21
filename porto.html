@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio - Anka Iccong Saputra</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link href="index.css" rel="stylesheet">
+  <style>
+    body {
+      background: url('https://images.unsplash.com/photo-1503264116251-35a269479413?auto=format&fit=crop&w=1350&q=80') no-repeat center center fixed;
+      background-size: cover;
+    }
+    .overlay {
+      background-color: rgba(255, 255, 255, 0.85);
+      min-height: 100vh;
+    }
+    .reveal {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: all 0.8s ease;
+    }
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .parallax {
+      background-attachment: fixed;
+      background-size: cover;
+      background-position: center;
+    }
+      .site-bg{position:fixed;inset:0;z-index:-1;background-image:linear-gradient(rgba(15,23,42,.75),rgba(2,6,23,.85)),url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1920&q=80');background-size:cover;background-position:center;background-attachment:fixed;}
+  </style>
+</head>
+<body class="bg-gray-100 text-gray-800 portfolio">
+  <div class="site-bg" aria-hidden="true"></div>
+<div class="overlay">
+
+  <!-- Header dengan Parallax -->
+  <header class="text-white py-32 shadow-lg reveal parallax" style="background-image: url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1350&q=80');">
+    <div class="container mx-auto text-center bg-black bg-opacity-50 p-6 rounded-2xl">
+      <h1 class="text-5xl font-bold">Anka Iccong Saputra</h1>
+      <p class="text-xl mt-4">Pelajar | SMK 1 Garut | 16 Tahun</p>
+    </div>
+  </header>
+
+  <!-- Tentang Saya -->
+  <section class="container mx-auto px-4 py-12 reveal">
+    <h2 class="text-2xl font-semibold mb-4">Tentang Saya</h2>
+    <p>Saya adalah seorang pelajar berusia 16 tahun dari SMK 1 Garut yang memiliki minat dalam teknologi, pemrograman, dan pembuatan game di Roblox Studio. Portofolio ini dibuat untuk menampilkan keterampilan, minat, dan proyek-proyek yang telah saya kerjakan.</p>
+  </section>
+
+  <!-- Proyek Roblox dengan Parallax -->
+  <section class="py-20 reveal parallax" style="background-image: url('https://images.unsplash.com/photo-1605902711622-cfb43c4437d1?auto=format&fit=crop&w=1350&q=80');">
+    <div class="container mx-auto px-4 bg-white bg-opacity-80 p-8 rounded-2xl">
+      <h2 class="text-2xl font-semibold mb-4">Proyek Roblox</h2>
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="bg-white p-6 rounded-2xl shadow-md project-card">
+          <h3 class="text-xl font-bold mb-2">Game Tembak-Tembakan Sederhana</h3>
+          <p class="mb-4">Sebuah game Roblox dengan tema tembak-tembakan sederhana menggunakan asset Roblox Studio dan scripting otomatis.</p>
+          <a href="#" class="btn-custom inline-block">Lihat Proyek</a>
+        </div>
+        <div class="bg-white p-6 rounded-2xl shadow-md project-card">
+          <h3 class="text-xl font-bold mb-2">Proyek Roblox Lainnya</h3>
+          <p class="mb-4">Eksperimen dengan berbagai script Roblox untuk membuat gameplay yang seru dan interaktif.</p>
+          <a href="#" class="btn-custom inline-block">Lihat Proyek</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kontak -->
+  <section class="container mx-auto px-4 py-12 reveal">
+    <h2 class="text-2xl font-semibold mb-4">Kontak</h2>
+    <p>Jika ingin berkomunikasi dengan saya, silakan hubungi melalui:</p>
+    <ul class="list-disc ml-6 mt-2">
+      <li>Email: <a href="mailto:anka@example.com" class="text-blue-500">anka@example.com</a></li>
+      <li>Instagram: <a href="https://instagram.com/anka" class="text-blue-500">@anka</a></li>
+    </ul>
+  </section>
+
+  <!-- Footer dengan Parallax -->
+  <footer class="text-gray-300 py-20 mt-12 reveal parallax" style="background-image: url('https://images.unsplash.com/photo-1503264116251-35a269479413?auto=format&fit=crop&w=1350&q=80');">
+    <div class="container mx-auto text-center bg-black bg-opacity-50 p-6 rounded-2xl">
+      <p>&copy; 2025 Anka Iccong Saputra. Semua Hak Dilindungi.</p>
+      <div class="mt-2 space-x-4">
+        <a href="#">LinkedIn</a>
+        <a href="#">GitHub</a>
+        <a href="#">Roblox</a>
+      </div>
+    </div>
+  </footer>
+
+</div>
+
+  <!-- Script Scroll Reveal -->
+  <script>
+    function revealOnScroll() {
+      const reveals = document.querySelectorAll('.reveal');
+      for (let i = 0; i < reveals.length; i++) {
+        let windowHeight = window.innerHeight;
+        let elementTop = reveals[i].getBoundingClientRect().top;
+        let elementVisible = 100;
+
+        if (elementTop < windowHeight - elementVisible) {
+          reveals[i].classList.add('active');
+        } else {
+          reveals[i].classList.remove('active');
+        }
+      }
+    }
+    window.addEventListener('scroll', revealOnScroll);
+    window.addEventListener('load', revealOnScroll);
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,62 @@
+/* portfolio.css */
+
+/* Animasi fade-in umum */
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in-up {
+  animation: fadeInUp 0.8s ease forwards;
+}
+
+/* Efek hover kartu project */
+.portfolio .project-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.portfolio .project-card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 8px 24px rgba(0, 200, 255, 0.2);
+}
+
+/* Tombol custom */
+.portfolio .btn-custom {
+  background: linear-gradient(90deg, #38bdf8, #0ea5e9);
+  color: #0f172a;
+  font-weight: 600;
+  padding: 10px 20px;
+  border-radius: 12px;
+  transition:  0.3s ease;
+}
+.portfolio .btn-custom:hover {
+  background: linear-gradient(90deg, #0ea5e9, #38bdf8);
+}
+
+/* Heading utama */
+.portfolio h1, .portfolio h2, .portfolio h3 {
+  letter-spacing: 0.5px;
+}
+
+/* Tambahan untuk footer link */
+.portfolio footer a {
+  position: relative;
+}
+.portfolio footer a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  left: 0;
+  bottom: -2px;
+  background: #38bdf8;
+  transition: width 0.3s ease;
+}
+.portfolio footer a:hover::after {
+  width: 100%;
+}
